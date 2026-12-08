@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Áreas de atuação | Advocacia</title>
+  <meta name="description" content="Conheça as áreas de atuação: família, trabalhista, previdenciário, consumidor, civil e imobiliário.">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><span class="brand__name" data-bind="nome">Nome da Advogada</span><span class="brand__sub">Advocacia</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+        <svg class="icon icon-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="icon icon-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <nav class="nav" id="menu" aria-label="Principal">
+        <a href="index.html">Início</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="areas.html">Áreas de atuação</a>
+        <a href="duvidas.html">Entenda seus direitos</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contato.html">Contato</a>
+        <a class="btn btn--gold" data-whatsapp target="_blank" rel="noopener">WhatsApp</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="crumbs" aria-label="Caminho"><a href="index.html">Início</a> / Áreas de atuação</nav>
+        <span class="eyebrow">Áreas de atuação</span>
+        <h1>Atuação em diferentes temas do direito.</h1>
+        <p>Cada demanda recebe análise individual. As informações abaixo são gerais e não substituem a orientação sobre o seu caso.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="grid grid--3" data-areas></div>
+      </div>
+    </section>
+
+    <section class="section section--alt">
+      <div class="container">
+        <div class="cta-band reveal">
+          <div>
+            <h2>Não encontrou o seu tema?</h2>
+            <p>Entre em contato para entender se e como podemos ajudar.</p>
+          </div>
+          <div class="btn-row">
+            <a class="btn btn--gold" href="contato.html">Entrar em contato</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-id" data-bind="nome">Nome da Advogada</p>
+          <p data-bind="oab">OAB/UF nº [000.000]</p>
+          <p data-bind="slogan"></p>
+        </div>
+        <div>
+          <h4>Navegação</h4>
+          <ul><li><a href="sobre.html">Sobre</a></li><li><a href="areas.html">Áreas de atuação</a></li><li><a href="duvidas.html">Entenda seus direitos</a></li><li><a href="faq.html">FAQ</a></li></ul>
+        </div>
+        <div>
+          <h4>Contato</h4>
+          <ul><li><a data-tel data-bind="telefone">(00) 00000-0000</a></li><li><a data-mail data-bind="email"></a></li><li><a data-whatsapp target="_blank" rel="noopener">WhatsApp</a></li></ul>
+        </div>
+        <div>
+          <h4>Redes</h4>
+          <div class="footer-socials" data-redes></div>
+        </div>
+      </div>
+      <div class="footer-resp"><strong>Aviso:</strong> as informações deste site têm caráter educativo e não constituem promessa de resultado nem substituem a análise do caso concreto.</div>
+      <div class="footer-bottom">
+        <span>© <span data-ano>2025</span> <span data-bind="nome"></span>. Todos os direitos reservados.</span>
+        <span><a href="privacidade.html">Política de Privacidade</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

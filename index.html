@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Advocacia | Compromisso e dedicação na defesa dos seus direitos</title>
+  <meta name="description" content="Atendimento jurídico com ética, transparência e dedicação. Conheça as áreas de atuação e tire dúvidas jurídicas iniciais.">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><span class="brand__name" data-bind="nome">Nome da Advogada</span><span class="brand__sub">Advocacia</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+        <svg class="icon icon-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="icon icon-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <nav class="nav" id="menu" aria-label="Principal">
+        <a href="index.html">Início</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="areas.html">Áreas de atuação</a>
+        <a href="duvidas.html">Entenda seus direitos</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contato.html">Contato</a>
+        <a class="btn btn--gold" data-whatsapp target="_blank" rel="noopener">WhatsApp</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero">
+      <div class="container hero__grid">
+        <div>
+          <p class="hero__name" data-bind="nome">Nome da Advogada</p>
+          <h1 data-bind="slogan">Compromisso, conhecimento e dedicação na defesa dos seus direitos.</h1>
+          <p class="lead" data-bind="apresentacao"></p>
+          <div class="btn-row">
+            <a class="btn btn--gold" data-whatsapp target="_blank" rel="noopener">Falar pelo WhatsApp</a>
+            <a class="btn btn--ghost-light" href="areas.html">Áreas de atuação</a>
+          </div>
+        </div>
+        <div class="hero__media">
+          <div class="hero__frame">
+            <img data-foto width="800" height="1000" alt="">
+            <div class="img-fallback ph-monogram"><div><span>J</span><small>Foto em breve</small></div></div>
+          </div>
+          <div class="hero__badge"><strong data-bind="oab">OAB/UF nº [000.000]</strong><span>Atendimento ético e transparente</span></div>
+        </div>
+      </div>
+      <a class="hero__scroll" href="#destaques" aria-label="Rolar para o conteúdo"></a>
+    </section>
+
+    <section class="strip" id="destaques" aria-label="Destaques">
+      <div class="container strip__inner">
+        <div class="strip__item"><strong>Escuta atenta</strong><span>Cada caso é ouvido com cuidado</span></div>
+        <div class="strip__item"><strong>Análise individual</strong><span>Orientação para a sua situação específica</span></div>
+        <div class="strip__item"><strong>Transparência</strong><span>Sem promessas de resultado</span></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Áreas de atuação</span>
+          <h2>Como posso ajudar</h2>
+          <p>Atuação em diferentes temas do direito, sempre com análise individual do caso.</p>
+        </div>
+        <div class="grid grid--3" data-areas data-limite="6"></div>
+        <p class="reveal" style="text-align:center;margin-top:40px"><a class="btn btn--ghost" href="areas.html">Ver todas as áreas</a></p>
+      </div>
+    </section>
+
+    <section class="section section--alt">
+      <div class="container split">
+        <div class="reveal">
+          <span class="eyebrow">Sobre o atendimento</span>
+          <h2>Orientação clara, em cada etapa</h2>
+          <p class="lead">Acredito que o direito deve ser compreensível. Você recebe informações honestas sobre caminhos, riscos e prazos, para decidir com segurança.</p>
+          <a class="btn btn--primary" href="sobre.html" style="margin-top:24px">Conheça a advogada</a>
+        </div>
+        <div class="grid" data-diferenciais></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="cta-band reveal">
+          <div>
+            <h2>Tem uma dúvida jurídica?</h2>
+            <p>Leia os artigos da Central "Entenda seus direitos" ou converse diretamente com a advogada.</p>
+          </div>
+          <div class="btn-row">
+            <a class="btn btn--gold" href="duvidas.html">Central de direitos</a>
+            <a class="btn btn--ghost-light" href="contato.html">Entrar em contato</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-id" data-bind="nome">Nome da Advogada</p>
+          <p data-bind="oab">OAB/UF nº [000.000]</p>
+          <p data-bind="slogan"></p>
+        </div>
+        <div>
+          <h4>Navegação</h4>
+          <ul><li><a href="sobre.html">Sobre</a></li><li><a href="areas.html">Áreas de atuação</a></li><li><a href="duvidas.html">Entenda seus direitos</a></li><li><a href="faq.html">FAQ</a></li></ul>
+        </div>
+        <div>
+          <h4>Contato</h4>
+          <ul><li><a data-tel data-bind="telefone">(00) 00000-0000</a></li><li><a data-mail data-bind="email"></a></li><li><a data-whatsapp target="_blank" rel="noopener">WhatsApp</a></li></ul>
+        </div>
+        <div>
+          <h4>Redes</h4>
+          <div class="footer-socials" data-redes></div>
+        </div>
+      </div>
+      <div class="footer-resp"><strong>Aviso:</strong> as informações deste site têm caráter educativo e não constituem promessa de resultado nem substituem a análise do caso concreto.</div>
+      <div class="footer-bottom">
+        <span>© <span data-ano>2025</span> <span data-bind="nome"></span>. Todos os direitos reservados.</span>
+        <span><a href="privacidade.html">Política de Privacidade</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

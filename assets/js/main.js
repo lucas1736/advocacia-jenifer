@@ -102,6 +102,8 @@
       return "<li><strong>" + esc(f.cargo) + "</strong><span>" + esc(f.local) + " · " + esc(f.periodo) + "</span></li>";
     });
     $("[data-especializacoes]").innerHTML = li(S.sobre.especializacoes, function (e) { return "<li><span>" + esc(e) + "</span></li>"; });
+    var filo = $("[data-bind='filosofia']");
+    if (filo) filo.textContent = S.sobre.filosofia;
     $("[data-trajetoria]").innerHTML = S.sobre.trajetoria.split("\n").map(function (p) { return esc(p); }).join("<br><br>");
     $("[data-valores]").innerHTML = li(S.sobre.valores, function (v) {
       return '<div class="value"><h4>' + esc(v.titulo) + "</h4><p>" + esc(v.texto) + "</p></div>";

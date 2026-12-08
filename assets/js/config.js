@@ -7,14 +7,14 @@
  */
 window.SITE = {
   advogada: {
-    nome: "Nome da Advogada",                 // Nome de exibição (ex.: "Dra. Maria Silva")
-    nomeCompleto: "[Nome completo da advogada]",
+    nome: "Jenifer Ribeiro dos Santos",
+    nomeCompleto: "Jenifer Ribeiro dos Santos",
     oab: "OAB/UF nº [000.000]",
-    cidade: "[Cidade - UF]"
+    cidade: "Caraguatatuba - SP"
   },
 
   escritorio: {
-    nome: "Nome da Advogada",                 // Nome do escritório, se houver
+    nome: "Jenifer Ribeiro dos Santos",
     slogan: "Compromisso, conhecimento e dedicação na defesa dos seus direitos.",
     apresentacao:
       "Atuação jurídica personalizada, com escuta atenta, orientação clara e acompanhamento responsável em cada etapa. " +
@@ -22,12 +22,12 @@ window.SITE = {
   },
 
   contato: {
-    telefone: "(00) 00000-0000",
-    telefoneLink: "+5500000000000",           // Formato internacional, somente números com +
-    whatsapp: "5500000000000",                // DDI + DDD + número, somente dígitos
+    telefone: "(12) 98103-0258",
+    telefoneLink: "+5512981030258",           // Formato internacional, somente números com +
+    whatsapp: "5512981030258",                // DDI + DDD + número, somente dígitos
     whatsappMensagem: "Olá! Gostaria de conversar com a advogada sobre uma orientação jurídica inicial.",
     email: "contato@seudominio.com.br",
-    endereco: ["[Rua / Avenida, nº]", "[Bairro]", "[Cidade - UF]", "[CEP]"],   // deixe [] para ocultar
+    endereco: ["R. Guarulhos, 157", "Centro", "Caraguatatuba - SP", "11660-070"],   // deixe [] para ocultar
     horario: [
       { dias: "[Segunda a sexta]", hora: "[00h às 00h]" },
       { dias: "[Sábado]", hora: "[Somente com agendamento]" }
@@ -91,7 +91,7 @@ window.SITE = {
       itens: ["Compra e venda de imóveis", "Contratos de aluguel", "Despejo", "Regularização de imóveis", "Usucapião"]
     },
     {
-      id: "empresarial", nome: "Direito Empresarial", icone: "building", ativo: true,
+      id: "empresarial", nome: "Direito Empresarial", icone: "building", ativo: false,
       resumo: "Consultoria e suporte jurídico para empresas e empreendedores.",
       itens: ["Contratos empresariais", "Consultoria jurídica", "Questões societárias", "Cobranças empresariais"]
     }

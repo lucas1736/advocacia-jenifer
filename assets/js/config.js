@@ -7,14 +7,14 @@
  */
 window.SITE = {
   advogada: {
-    nome: "Jenifer Ribeiro dos Santos",
+    nome: "Jenifer Ribeiro",
     nomeCompleto: "Jenifer Ribeiro dos Santos",
-    oab: "OAB/UF nº [000.000]",
+    oab: "OAB/SP 533.967",
     cidade: "Caraguatatuba - SP"
   },
 
   escritorio: {
-    nome: "Jenifer Ribeiro dos Santos",
+    nome: "Jenifer Ribeiro",
     slogan: "Compromisso, conhecimento e dedicação na defesa dos seus direitos.",
     apresentacao:
       "Atuação jurídica personalizada, com escuta atenta, orientação clara e acompanhamento responsável em cada etapa. " +
@@ -56,44 +56,77 @@ window.SITE = {
   // ------------------------------------------------------------------------
   areas: [
     {
-      id: "civil", nome: "Direito Civil", icone: "file", ativo: true,
-      resumo: "Proteção de direitos nas relações do dia a dia, contratos e reparações.",
-      itens: ["Indenizações", "Danos morais e materiais", "Contratos", "Cobranças indevidas", "Responsabilidade civil", "Direito do consumidor"]
-    },
-    {
-      id: "familia", nome: "Direito de Família", icone: "heart", ativo: true,
-      resumo: "Orientação sensível e cuidadosa em momentos de transição familiar.",
-      itens: ["Divórcio", "Pensão alimentícia", "Guarda dos filhos", "Regulamentação de visitas", "União estável", "Inventário e partilha de bens"]
-    },
-    {
-      id: "trabalhista", nome: "Direito Trabalhista", icone: "briefcase", ativo: true,
-      resumo: "Defesa dos direitos de trabalhadores em rescisões, jornadas e vínculos.",
-      itens: ["Rescisão contratual", "Verbas rescisórias", "Horas extras", "Assédio moral", "Reconhecimento de vínculo empregatício", "Direitos do trabalhador"]
-    },
-    {
-      id: "previdenciario", nome: "Direito Previdenciário", icone: "shield", ativo: true,
-      resumo: "Orientação sobre benefícios do INSS, aposentadorias e revisões.",
-      itens: ["Aposentadorias", "Auxílio por incapacidade", "Benefício assistencial BPC/LOAS", "Pensão por morte", "Revisão de benefícios"]
-    },
-    {
-      id: "consumidor", nome: "Direito do Consumidor", icone: "cart", ativo: true,
-      resumo: "Soluções para problemas com bancos, compras, serviços e planos de saúde.",
-      itens: ["Problemas com bancos", "Cobranças indevidas", "Negativação indevida", "Problemas com compras", "Serviços não prestados", "Problemas com planos de saúde"]
-    },
-    {
-      id: "penal", nome: "Direito Penal", icone: "gavel", ativo: true,
+      id: "penal",
+      nome: "Direito Penal",
+      icone: "gavel",
+      ativo: true,
       resumo: "Orientação e defesa em procedimentos criminais, com atenção a cada etapa.",
-      itens: ["Defesa criminal", "Acompanhamento de investigações", "Orientação em procedimentos criminais", "Acompanhamento processual"]
+      itens: ["Defesa criminal","Acompanhamento de investigações","Orientação em procedimentos criminais","Acompanhamento processual"],
+      prioritaria: true
     },
     {
-      id: "imobiliario", nome: "Direito Imobiliário", icone: "home", ativo: true,
+      id: "previdenciario",
+      nome: "Direito Previdenciário",
+      icone: "shield",
+      ativo: true,
+      resumo: "Orientação sobre benefícios do INSS, aposentadorias e revisões.",
+      itens: ["Aposentadorias","Auxílio por incapacidade","Benefício assistencial BPC/LOAS","Pensão por morte","Revisão de benefícios"]
+    },
+    {
+      id: "civil",
+      nome: "Direito Civil",
+      icone: "file",
+      ativo: true,
+      resumo: "Proteção de direitos nas relações do dia a dia, contratos e reparações.",
+      itens: ["Indenizações","Danos morais e materiais","Contratos","Cobranças indevidas","Responsabilidade civil","Direito do consumidor"]
+    },
+    {
+      id: "familia",
+      nome: "Direito de Família",
+      icone: "heart",
+      ativo: true,
+      resumo: "Orientação sensível e cuidadosa em momentos de transição familiar.",
+      itens: ["Divórcio","Pensão alimentícia","Guarda dos filhos","Regulamentação de visitas","União estável"]
+    },
+    {
+      id: "sucessoes",
+      nome: "Direito das Sucessões",
+      icone: "file",
+      ativo: true,
+      resumo: "Organização e orientação na partilha de bens e na transmissão do patrimônio.",
+      itens: ["Inventário judicial e extrajudicial","Partilha de bens","Testamento","Herança e herdeiros","Planejamento sucessório"]
+    },
+    {
+      id: "trabalhista",
+      nome: "Direito Trabalhista",
+      icone: "briefcase",
+      ativo: true,
+      resumo: "Defesa dos direitos de trabalhadores em rescisões, jornadas e vínculos.",
+      itens: ["Rescisão contratual","Verbas rescisórias","Horas extras","Assédio moral","Reconhecimento de vínculo empregatício","Direitos do trabalhador"]
+    },
+    {
+      id: "consumidor",
+      nome: "Direito do Consumidor",
+      icone: "cart",
+      ativo: true,
+      resumo: "Soluções para problemas com bancos, compras, serviços e planos de saúde.",
+      itens: ["Problemas com bancos","Cobranças indevidas","Negativação indevida","Problemas com compras","Serviços não prestados","Problemas com planos de saúde"]
+    },
+    {
+      id: "imobiliario",
+      nome: "Direito Imobiliário",
+      icone: "home",
+      ativo: true,
       resumo: "Segurança jurídica em negociações, locações e regularização de imóveis.",
-      itens: ["Compra e venda de imóveis", "Contratos de aluguel", "Despejo", "Regularização de imóveis", "Usucapião"]
+      itens: ["Compra e venda de imóveis","Contratos de aluguel","Despejo","Regularização de imóveis","Usucapião"]
     },
     {
-      id: "empresarial", nome: "Direito Empresarial", icone: "building", ativo: false,
+      id: "empresarial",
+      nome: "Direito Empresarial",
+      icone: "building",
+      ativo: false,
       resumo: "Consultoria e suporte jurídico para empresas e empreendedores.",
-      itens: ["Contratos empresariais", "Consultoria jurídica", "Questões societárias", "Cobranças empresariais"]
+      itens: ["Contratos empresariais","Consultoria jurídica","Questões societárias","Cobranças empresariais"]
     }
   ],
 

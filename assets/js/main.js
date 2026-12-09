@@ -68,7 +68,8 @@
     var lim = el.getAttribute("data-limite");
     var lista = ativas().slice(0, lim ? +lim : undefined);
     el.innerHTML = lista.map(function (a) {
-      return '<article class="card area-card reveal"><div class="area-card__head"><div><h3>' + esc(a.nome) +
+      return '<article class="card area-card reveal' + (a.prioritaria ? " area-card--prioritaria" : "") + '"><div class="area-card__head"><div>' +
+        (a.prioritaria ? '<span class="badge-prio">Área prioritária</span>' : "") + "<h3>" + esc(a.nome) +
         "</h3></div></div><p>" + esc(a.resumo) + "</p><ul>" +
         a.itens.map(function (i) { return "<li>" + esc(i) + "</li>"; }).join("") + "</ul></article>";
     }).join("");

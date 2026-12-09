@@ -35,7 +35,7 @@ window.SITE = {
     atendimentoOnline: true,                  // Mostra "Atendimento online disponível" na página de contato
     // Redes profissionais: deixe a url vazia ("") para ocultar a rede.
     redes: [
-      { nome: "Instagram", url: "", icone: "instagram" },
+      { nome: "Instagram", url: "https://www.instagram.com/jeniferribeiroadv", icone: "instagram" },
       { nome: "LinkedIn", url: "", icone: "linkedin" },
       { nome: "Facebook", url: "", icone: "facebook" }
     ],

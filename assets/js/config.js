@@ -26,11 +26,11 @@ window.SITE = {
     telefoneLink: "+5512981030258",           // Formato internacional, somente números com +
     whatsapp: "5512981030258",                // DDI + DDD + número, somente dígitos
     whatsappMensagem: "Olá! Gostaria de conversar com a advogada sobre uma orientação jurídica inicial.",
-    email: "contato@seudominio.com.br",
+    email: "dra.jeniferribeiro@hotmail.com",
     endereco: ["R. Guarulhos, 157", "Centro", "Caraguatatuba - SP", "11660-070"],   // deixe [] para ocultar
     horario: [
-      { dias: "[Segunda a sexta]", hora: "[00h às 00h]" },
-      { dias: "[Sábado]", hora: "[Somente com agendamento]" }
+      { dias: "Demais áreas: segunda a sexta", hora: "9h às 18h" },
+      { dias: "Criminal", hora: "Atendimento 24 horas" }
     ],
     atendimentoOnline: true,                  // Mostra "Atendimento online disponível" na página de contato
     // Redes profissionais: deixe a url vazia ("") para ocultar a rede.
@@ -145,7 +145,7 @@ window.SITE = {
     foto: "assets/img/advogada.jpg",
     fotoAlt: "Foto profissional da advogada",
     formacao: [
-      { titulo: "Graduação em Direito", instituicao: "[Instituição de ensino]", periodo: "[Ano de conclusão]" }
+      { titulo: "Graduação em Direito", instituicao: "Unicsul", periodo: "2022" }
     ],
     especializacoes: [
       "[Especialização / pós-graduação — instituição — ano]",

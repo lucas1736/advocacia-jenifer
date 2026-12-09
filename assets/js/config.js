@@ -155,8 +155,10 @@ window.SITE = {
       { cargo: "[Cargo ou função]", local: "[Organização / escritório]", periodo: "[Período]" }
     ],
     trajetoria:
-      "[Descreva aqui sua trajetória na advocacia: como começou, as áreas em que atuou e os principais marcos profissionais.]\n" +
-      "[Inclua, se desejar, uma breve apresentação pessoal, sem exposição de clientes ou casos sigilosos.]",
+      "Uma advocacia pautada na ética, no comprometimento e na defesa dos seus direitos.\n" +
+      "Jenifer Ribeiro dos Santos, advogada inscrita na OAB/SP sob o nº 533.967, com atuação voltada à prestação de serviços jurídicos personalizados, prezando pela ética, transparência, responsabilidade e excelência profissional.\n" +
+      "Cada caso é analisado de forma individualizada, com atenção às particularidades de cada cliente, orientação jurídica clara e atuação estratégica.\n" +
+      "Meu compromisso é oferecer um atendimento humanizado e responsável, proporcionando segurança jurídica e clareza na tomada de decisões.",
     filosofia:
       "Acredito que o direito deve ser acessível e compreensível. Cada pessoa merece ser ouvida com atenção, receber " +
       "informações claras sobre suas opções e ser acompanhada com responsabilidade em cada etapa.",

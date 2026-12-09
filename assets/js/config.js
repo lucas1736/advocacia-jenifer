@@ -61,7 +61,7 @@ window.SITE = {
       icone: "gavel",
       ativo: true,
       resumo: "Orientação e defesa em procedimentos criminais, com atenção a cada etapa.",
-      itens: ["Defesa criminal","Acompanhamento de investigações","Orientação em procedimentos criminais","Acompanhamento processual"],
+      itens: ["Defesa em processos criminais","Acompanhamento de investigações","Orientação jurídica"],
       prioritaria: true
     },
     {
@@ -70,7 +70,7 @@ window.SITE = {
       icone: "shield",
       ativo: true,
       resumo: "Orientação sobre benefícios do INSS, aposentadorias e revisões.",
-      itens: ["Aposentadorias","Auxílio por incapacidade","Benefício assistencial BPC/LOAS","Pensão por morte","Revisão de benefícios"]
+      itens: ["Aposentadorias","Pensões","Auxílio-doença","BPC/LOAS","Benefícios previdenciários"]
     },
     {
       id: "civil",
@@ -94,7 +94,7 @@ window.SITE = {
       icone: "file",
       ativo: true,
       resumo: "Organização e orientação na partilha de bens e na transmissão do patrimônio.",
-      itens: ["Inventário judicial e extrajudicial","Partilha de bens","Testamento","Herança e herdeiros","Planejamento sucessório"]
+      itens: ["Inventários","Partilha de bens","Heranças","Testamentos"]
     },
     {
       id: "trabalhista",
@@ -186,11 +186,11 @@ window.SITE = {
     },
     {
       pergunta: "Como funciona a contratação dos serviços?",
-      resposta: "[Descreva o processo: proposta, honorários, contrato escrito e forma de pagamento.] A contratação só se concretiza após análise do caso e assinatura de instrumento próprio, com todas as condições esclarecidas."
+      resposta: "Os honorários são definidos após a análise do caso. A contratação só se concretiza após análise do caso e assinatura de instrumento próprio, com todas as condições esclarecidas."
     },
     {
       pergunta: "Posso receber atendimento online?",
-      resposta: "[Confirme se o atendimento online está disponível.] Quando disponível, o atendimento por videochamada ou telefone segue as mesmas regras de sigilo e de orientação do atendimento presencial."
+      resposta: "Sim. O atendimento é presencial e online, com as mesmas regras de sigilo e de orientação."
     },
     {
       pergunta: "Como acompanhar meu processo?",

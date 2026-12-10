@@ -446,6 +446,12 @@ body.is-ready main { animation: pageIn .7s var(--ease) both; }
 /* ---------- Contato ---------- */
 .contact { display: grid; grid-template-columns: .9fr 1.1fr; gap: clamp(36px, 5vw, 72px); align-items: start; }
 .info-list { display: grid; gap: 14px; margin-top: 8px; }
+.info-list li { display: flex; gap: 18px; align-items: flex-start; padding: 20px 0; border-bottom: 1px solid var(--linha); list-style: none; }
+.info-list li:first-child { padding-top: 0; }
+.info-list li > div { display: grid; gap: 6px; min-width: 0; }
+.info-list strong { font-family: var(--sans); font-size: .78rem; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: var(--verde-3); }
+.info-list a, .info-list span { color: var(--grafite); font-size: 1rem; line-height: 1.5; overflow-wrap: anywhere; }
+.info-list a:hover { color: var(--dourado-texto); }
 .info-item { display: flex; gap: 18px; align-items: flex-start; padding: 20px 0; border-bottom: 1px solid var(--linha); }
 .info-item:first-child { padding-top: 0; }
 .info-item .icon-box { width: 48px; height: 48px; border-radius: 14px; }

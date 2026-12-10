@@ -51,7 +51,7 @@ window.ARTIGOS = [
     pergunta: "O que é um inquérito policial?",
     resumo: "É a investigação preliminar conduzida pela polícia para apurar um crime e sua autoria.",
     explicacao: [
-      "O inquérito reúne provas sobre um fato possivelmente criminoso, como depoimentos, perícias e documentos.",
+      "O inquérito reúne provas sobre um fato possivelmente criminoso, como depoimentos, perícias e documentos. Pode começar de ofício pela polícia, por requisição do juiz ou do Ministério Público, ou por requerimento da vítima.",
       "Ele serve de base para o Ministério Público decidir se apresenta denúncia. Nem todo inquérito termina em processo."
     ],
     direitos: [
@@ -128,11 +128,11 @@ window.ARTIGOS = [
     resumo: "É a apresentação da pessoa presa a um juiz em até 24 horas, para verificar a legalidade da prisão.",
     explicacao: [
       "Na audiência de custódia, o juiz ouve a pessoa presa, na presença do Ministério Público e da defesa.",
-      "O objetivo é checar se a prisão foi legal e necessária, e se houve maus-tratos ou tortura."
+      "O objetivo é checar se a prisão foi legal e necessária, e se houve maus-tratos ou tortura. Nessa audiência não se discute a tese de defesa nem o mérito da acusação."
     ],
     direitos: [
       "A pessoa tem direito a ser apresentada ao juiz em até 24 horas.",
-      "Pode pedir liberdade provisória ou medidas cautelares diferentes da prisão."
+      "Após a audiência, o juiz pode relaxar a prisão ilegal, conceder liberdade provisória com ou sem medidas cautelares (como comparecimento periódico em juízo) ou converter a prisão em preventiva, quando necessária."
     ],
     passos: [
       "Confirme com a defesa a data e o horário da audiência.",

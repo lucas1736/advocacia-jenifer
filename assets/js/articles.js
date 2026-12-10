@@ -4,13 +4,12 @@
  *
  * Para adicionar um artigo, copie um bloco existente, altere o "slug"
  * (usado na URL: artigo.html?id=slug), a categoria e o conteúdo.
- * Categorias válidas: familia, trabalhista, consumidor, previdenciario,
+ * Categorias válidas: familia, consumidor, previdenciario,
  * civil, imobiliario (ver "CATEGORIAS" abaixo).
  * ==========================================================================
  */
 window.CATEGORIAS = {
   familia: "Família",
-  trabalhista: "Trabalhista",
   consumidor: "Consumidor",
   previdenciario: "Previdenciário",
   civil: "Civil",
@@ -127,118 +126,6 @@ window.ARTIGOS = [
     ],
     quandoProcurar: "Sempre que houver bens, filhos menores ou dúvidas sobre o acordo, para evitar prejuízos futuros.",
     tags: ["divórcio", "consensual", "partilha", "cartório"]
-  },
-
-  // ------------------------------------------------------------ TRABALHISTA
-  {
-    slug: "fui-demitido-quais-direitos",
-    categoria: "trabalhista",
-    pergunta: "Fui demitido, quais são meus direitos?",
-    resumo: "Os valores variam conforme o tipo de demissão: sem justa causa, com justa causa ou por acordo.",
-    explicacao: [
-      "Na dispensa sem justa causa, o trabalhador tem direito, em regra, ao saldo de salário, aviso prévio, férias proporcionais e vencidas (com acréscimo de 1/3), 13º salário proporcional, saque do FGTS com multa de 40% e, quando cumpridos os requisitos, seguro-desemprego.",
-      "Na dispensa por justa causa, o direito é mais restrito: saldo de salário e férias vencidas, quando houver, além de outros valores específicos previstos em lei."
-    ],
-    direitos: [
-      "Recebimento das verbas rescisórias no prazo previsto em lei.",
-      "Liberação do FGTS e do seguro-desemprego, conforme os requisitos.",
-      "Entrega do termo de rescisão e das guias necessárias para os saques."
-    ],
-    passos: [
-      "Peça o termo de rescisão (TRCT) e confira cada valor recebido.",
-      "Guarde holerites, extratos do FGTS e comprovantes de pagamento.",
-      "Se houver diferenças ou valores não pagos, procure orientação antes de assinar qualquer quitação."
-    ],
-    documentos: [
-      "Carteira de trabalho (CTPS)",
-      "Termo de rescisão (TRCT) e comprovantes de pagamento",
-      "Holerites e extratos do FGTS",
-      "Documento de identidade e CPF"
-    ],
-    quandoProcurar: "Se os valores pagos forem menores que os devidos, se houver dúvida sobre a justa causa ou se a empresa se recusar a pagar.",
-    tags: ["demissão", "rescisão", "FGTS", "verbas rescisórias"]
-  },
-  {
-    slug: "horas-extras",
-    categoria: "trabalhista",
-    pergunta: "Tenho direito a receber horas extras?",
-    resumo: "Sim, quando a jornada ultrapassa o limite legal ou o combinado, com adicional mínimo de 50%.",
-    explicacao: [
-      "A Constituição garante, no mínimo, adicional de 50% sobre a hora normal de trabalho extraordinária. A jornada padrão é de até 8 horas diárias e 44 horas semanais, salvo previsão específica em norma coletiva ou contrato.",
-      "Também fazem parte do direito o intervalo para descanso e alimentação e, em regra, o registro correto da jornada. Banco de horas só é válido quando previsto em acordo ou convenção e respeitados os limites legais."
-    ],
-    direitos: [
-      "Pagamento das horas extras com o adicional legal ou coletivo.",
-      "Compensação de jornada somente quando prevista corretamente.",
-      "Respeito aos intervalos intrajornada e interjornada."
-    ],
-    passos: [
-      "Anote, diariamente, horários de entrada, saída e intervalos.",
-      "Guarde mensagens, escalas e registros de ponto que comprovem a jornada.",
-      "Verifique se os holerites mostram as horas extras pagas."
-    ],
-    documentos: [
-      "Registros de ponto ou anotações pessoais da jornada",
-      "Holerites e escalas de trabalho",
-      "Mensagens e e-mails que comprovem o trabalho fora do horário",
-      "Indicação de testemunhas, se houver"
-    ],
-    quandoProcurar: "Quando a jornada extra é habitual e não aparece nos pagamentos, ou quando há banco de horas sem acordo formal.",
-    tags: ["horas extras", "jornada", "ponto", "adicional"]
-  },
-  {
-    slug: "pedir-demissao-receber-direitos",
-    categoria: "trabalhista",
-    pergunta: "Posso pedir demissão e receber meus direitos?",
-    resumo: "Sim. Ao pedir demissão, você recebe as verbas já adquiridas, mas perde algumas indenizações.",
-    explicacao: [
-      "No pedido de demissão, o trabalhador tem direito ao saldo de salário, às férias vencidas e proporcionais com acréscimo de 1/3 e ao 13º salário proporcional.",
-      "Não há direito à multa de 40% do FGTS, ao saque do FGTS nem ao seguro-desemprego. Se o aviso prévio não for cumprido, o valor correspondente pode ser descontado."
-    ],
-    direitos: [
-      "Recebimento das verbas rescisórias proporcionais ao tempo trabalhado.",
-      "Retirada da CTPS e do termo de rescisão com a data correta da saída."
-    ],
-    passos: [
-      "Calcule, com a ajuda de um holerite, o que será recebido.",
-      "Confirme a forma de cumprimento do aviso prévio, quando houver.",
-      "Não assine quitação sem conferir todos os valores."
-    ],
-    documentos: [
-      "Carteira de trabalho (CTPS)",
-      "Holerites e extratos do FGTS",
-      "Documento de identidade e CPF"
-    ],
-    quandoProcurar: "Antes de pedir demissão, se houver dívidas da empresa, pendências de horas extras ou pressão para assinar acordo.",
-    tags: ["pedido de demissão", "rescisão", "férias", "aviso prévio"]
-  },
-  {
-    slug: "empresa-nao-paga-rescisao",
-    categoria: "trabalhista",
-    pergunta: "O que acontece se a empresa não pagar minha rescisão?",
-    resumo: "A lei fixa prazo para o pagamento e prevê multa pelo atraso. Se não houver pagamento, é possível cobrar judicialmente.",
-    explicacao: [
-      "O pagamento das verbas rescisórias deve ser feito dentro do prazo legal. Quando o atraso acontece, a legislação prevê multa em favor do trabalhador.",
-      "Se a empresa não pagar, o trabalhador pode buscar a cobrança por meio de reclamação trabalhista, que pode incluir os valores devidos, a multa e outras verbas relacionadas ao contrato."
-    ],
-    direitos: [
-      "Recebimento integral das verbas rescisórias no prazo legal.",
-      "Multa pelo atraso no pagamento, quando cabível.",
-      "Cobrança judicial de valores não pagos, inclusive FGTS não depositado."
-    ],
-    passos: [
-      "Registre o atraso e guarde as comunicações com a empresa.",
-      "Envie notificação formal, quando possível, para pedir o pagamento.",
-      "Procure orientação para avaliar a reclamação trabalhista."
-    ],
-    documentos: [
-      "Termo de rescisão (TRCT)",
-      "Carteira de trabalho (CTPS)",
-      "Comprovantes de comunicação com a empresa",
-      "Extratos do FGTS e holerites"
-    ],
-    quandoProcurar: "Assim que o prazo de pagamento terminar sem depósito, para evitar a perda de provas e de prazos.",
-    tags: ["rescisão", "atraso", "reclamação trabalhista", "multa"]
   },
 
   // ------------------------------------------------------------ CONSUMIDOR

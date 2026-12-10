@@ -100,7 +100,7 @@ window.SITE = {
       id: "trabalhista",
       nome: "Direito Trabalhista",
       icone: "briefcase",
-      ativo: true,
+      ativo: false,
       resumo: "Defesa dos direitos de trabalhadores em rescisões, jornadas e vínculos.",
       itens: ["Rescisão contratual","Verbas rescisórias","Horas extras","Assédio moral","Reconhecimento de vínculo empregatício","Direitos do trabalhador"]
     },

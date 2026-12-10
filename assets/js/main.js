@@ -52,7 +52,7 @@
     var redes = S.contato.redes.filter(function (r) { return r.url; });
     $$("[data-redes]").forEach(function (el) {
       el.innerHTML = redes.map(function (r) {
-        return '<a href="' + esc(r.url) + '" target="_blank" rel="noopener">' + esc(r.nome) + "</a>";
+        return '<a href="' + esc(r.url) + '" target="_blank" rel="noopener" aria-label="' + esc(r.nome) + '" title="' + esc(r.nome) + '"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></svg></a>';
       }).join("");
       el.hidden = !redes.length;
     });

@@ -147,13 +147,8 @@ window.SITE = {
     formacao: [
       { titulo: "Graduação em Direito", instituicao: "Unicsul", periodo: "2022" }
     ],
-    especializacoes: [
-      "[Especialização / pós-graduação — instituição — ano]",
-      "[Curso ou capacitação — instituição — ano]"
-    ],
-    experiencia: [
-      { cargo: "[Cargo ou função]", local: "[Organização / escritório]", periodo: "[Período]" }
-    ],
+    especializacoes: [],
+    experiencia: [],
     trajetoria:
       "Uma advocacia pautada na ética, no comprometimento e na defesa dos seus direitos.\n" +
       "Jenifer Ribeiro dos Santos, advogada inscrita na OAB/SP sob o nº 533.967, com atuação voltada à prestação de serviços jurídicos personalizados, prezando pela ética, transparência, responsabilidade e excelência profissional.\n" +
@@ -176,11 +171,11 @@ window.SITE = {
   faq: [
     {
       pergunta: "Como funciona a primeira consulta?",
-      resposta: "[Descreva o formato: presencial ou online, duração aproximada e o que o cliente deve trazer.] Na primeira conversa, a advogada ouve o relato, identifica o tema e explica, de forma geral, os caminhos possíveis."
+      resposta: "Na primeira conversa, a advogada ouve o relato, identifica o tema e explica, de forma geral, os caminhos possíveis."
     },
     {
       pergunta: "Preciso pagar para tirar uma dúvida?",
-      resposta: "[Informe a política do escritório.] Os conteúdos da Central \"Entenda seus direitos\" são informativos e gratuitos. Orientações individualizadas, quando oferecidas, seguem as condições informadas pela advogada antes de qualquer contratação."
+      resposta: "Os conteúdos da Central \"Entenda seus direitos\" são informativos e gratuitos. Orientações individualizadas, quando oferecidas, seguem as condições informadas pela advogada antes de qualquer contratação."
     },
     {
       pergunta: "Quais documentos devo apresentar?",
@@ -196,7 +191,7 @@ window.SITE = {
     },
     {
       pergunta: "Como acompanhar meu processo?",
-      resposta: "[Explique o canal de acompanhamento.] Quando houver processo judicial, o número do processo permite consultar a movimentação nos tribunais. A advogada também informa os andamentos relevantes diretamente ao cliente."
+      resposta: "Quando houver processo judicial, o número do processo permite consultar a movimentação nos tribunais. A advogada também informa os andamentos relevantes diretamente ao cliente."
     }
   ]
 };

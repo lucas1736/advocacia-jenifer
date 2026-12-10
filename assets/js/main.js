@@ -99,12 +99,9 @@
     $("[data-formacao]").innerHTML = li(S.sobre.formacao, function (f) {
       return "<li><strong>" + esc(f.titulo) + "</strong><span>" + esc(f.instituicao) + " · " + esc(f.periodo) + "</span></li>";
     });
-    $("[data-experiencia]").innerHTML = li(S.sobre.experiencia, function (f) {
-      return "<li><strong>" + esc(f.cargo) + "</strong><span>" + esc(f.local) + " · " + esc(f.periodo) + "</span></li>";
-    });
     $("[data-especializacoes]").innerHTML = li(S.sobre.especializacoes, function (e) { return "<li><span>" + esc(e) + "</span></li>"; });
-    // Oculta títulos de seções vazias (especializações ou experiência ainda não informadas)
-    ["[data-especializacoes]", "[data-experiencia]"].forEach(function (sel) {
+    // Oculta título de especializações quando ainda não informadas
+    ["[data-especializacoes]"].forEach(function (sel) {
       var lista = $(sel);
       if (lista && !lista.children.length) { lista.hidden = true; if (lista.previousElementSibling) lista.previousElementSibling.hidden = true; }
     });

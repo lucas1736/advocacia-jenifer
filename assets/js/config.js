@@ -148,7 +148,6 @@ window.SITE = {
       { titulo: "Graduação em Direito", instituicao: "Unicsul", periodo: "2022" }
     ],
     especializacoes: [],
-    experiencia: [],
     trajetoria:
       "Uma advocacia pautada na ética, no comprometimento e na defesa dos seus direitos.\n" +
       "Jenifer Ribeiro dos Santos, advogada inscrita na OAB/SP sob o nº 533.967, com atuação voltada à prestação de serviços jurídicos personalizados, prezando pela ética, transparência, responsabilidade e excelência profissional.\n" +

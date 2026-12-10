@@ -320,7 +320,7 @@ body.is-ready main { animation: pageIn .7s var(--ease) both; }
 /* ---------- Sobre ---------- */
 .profile { display: grid; grid-template-columns: .85fr 1.15fr; gap: clamp(40px, 6vw, 88px); align-items: start; }
 .profile__aside { position: sticky; top: calc(var(--header-h) + 28px); }
-.profile__photo { border-radius: 200px 200px var(--raio) var(--raio); overflow: hidden; aspect-ratio: 4/5; box-shadow: var(--sombra-hover); background: var(--verde-2); border: 1px solid rgba(197,166,106,.35); }
+.profile__photo { border-radius: 200px 200px var(--raio) var(--raio); overflow: hidden; aspect-ratio: 4/5; box-shadow: var(--sombra-hover); background: var(--verde-2); border: 2px solid var(--dourado); }
 .profile__photo img { width: 100%; height: 100%; object-fit: cover; object-position: center top; }
 .profile__id { margin-top: 26px; text-align: center; }
 .profile__id h2 { font-size: 2rem; margin-bottom: 6px; }

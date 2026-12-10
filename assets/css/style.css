@@ -10,9 +10,9 @@
   --dourado: #B8923E;
   --dourado-claro: #DDBF7A;
   --dourado-texto: #7A5C1E;
-  --off: #FAF8F3;
-  --off-2: #EBE5D8;
-  --off-3: #E2DACA;
+  --off: #FBF6E9;
+  --off-2: #F1E6CC;
+  --off-3: #E6D3A6;
   --branco: #FFFFFF;
   --grafite: #292D2B;
   --grafite-2: #545A57;
@@ -196,7 +196,7 @@ p { margin: 0 0 1em; }
 .hero__frame img { width: 100%; height: 100%; object-fit: cover; object-position: center top; }
 .hero__frame .logo-hero { width: 82%; height: auto; object-fit: contain; }
 .hero__badge {
-  position: absolute; left: -28px; bottom: 36px; background: var(--off); color: var(--verde);
+  position: absolute; left: -28px; bottom: 36px; background: var(--branco); color: var(--verde); border: 1px solid rgba(184,146,62,.35);
   padding: 18px 22px; border-radius: 14px; box-shadow: var(--sombra-hover); max-width: 230px;
   animation: float 6s ease-in-out infinite;
 }

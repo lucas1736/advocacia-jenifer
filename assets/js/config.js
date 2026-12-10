@@ -108,7 +108,7 @@ window.SITE = {
       id: "consumidor",
       nome: "Direito do Consumidor",
       icone: "cart",
-      ativo: true,
+      ativo: false,
       resumo: "Soluções para problemas com bancos, compras, serviços e planos de saúde.",
       itens: ["Problemas com bancos","Cobranças indevidas","Negativação indevida","Problemas com compras","Serviços não prestados","Problemas com planos de saúde"]
     },
@@ -116,7 +116,7 @@ window.SITE = {
       id: "imobiliario",
       nome: "Direito Imobiliário",
       icone: "home",
-      ativo: true,
+      ativo: false,
       resumo: "Segurança jurídica em negociações, locações e regularização de imóveis.",
       itens: ["Compra e venda de imóveis","Contratos de aluguel","Despejo","Regularização de imóveis","Usucapião"]
     },

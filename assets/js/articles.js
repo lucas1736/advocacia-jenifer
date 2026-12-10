@@ -5,10 +5,11 @@
  * Para adicionar um artigo, copie um bloco existente, altere o "slug"
  * (usado na URL: artigo.html?id=slug), a categoria e o conteúdo.
  * Categorias válidas: familia, consumidor, previdenciario,
- * civil, imobiliario (ver "CATEGORIAS" abaixo).
+ * penal, civil, imobiliario (ver "CATEGORIAS" abaixo).
  * ==========================================================================
  */
 window.CATEGORIAS = {
+  penal: "Penal",
   familia: "Família",
   consumidor: "Consumidor",
   previdenciario: "Previdenciário",
@@ -17,6 +18,135 @@ window.CATEGORIAS = {
 };
 
 window.ARTIGOS = [
+  // ------------------------------------------------------------ PENAL
+  {
+    slug: "o-que-fazer-ao-ser-intimado-para-depor",
+    categoria: "penal",
+    pergunta: "O que fazer ao ser intimado para depor na polícia?",
+    resumo: "Compareça no dia marcado, saiba que você tem direitos e procure orientação antes de falar.",
+    explicacao: [
+      "A intimação para depor é um chamado da autoridade para prestar esclarecimentos. Não é, por si só, uma acusação formal.",
+      "Antes do depoimento, vale buscar orientação, sobretudo quando você já aparece como suspeito ou investigado."
+    ],
+    direitos: [
+      "Você tem direito ao silêncio e não é obrigado a produzir prova contra si mesmo.",
+      "Pode ser acompanhado por advogado durante o depoimento."
+    ],
+    passos: [
+      "Leia a intimação e confirme o motivo, a data e o local.",
+      "Reúna documentos e informações relacionadas ao fato.",
+      "Converse com um advogado antes de comparecer, principalmente se houver risco de ser investigado."
+    ],
+    documentos: [
+      "Documento de identidade",
+      "Intimação ou notificação recebida",
+      "Documentos relacionados ao fato, se houver"
+    ],
+    quandoProcurar: "Sempre que você for intimado como suspeito, investigado ou acusado, ou tiver dúvida sobre o que dizer.",
+    tags: ["intimação", "depoimento", "polícia", "investigação"]
+  },
+  {
+    slug: "inquerito-policial-o-que-e",
+    categoria: "penal",
+    pergunta: "O que é um inquérito policial?",
+    resumo: "É a investigação preliminar conduzida pela polícia para apurar um crime e sua autoria.",
+    explicacao: [
+      "O inquérito reúne provas sobre um fato possivelmente criminoso, como depoimentos, perícias e documentos.",
+      "Ele serve de base para o Ministério Público decidir se apresenta denúncia. Nem todo inquérito termina em processo."
+    ],
+    direitos: [
+      "O investigado tem direito de acompanhar o andamento por meio de advogado e de ter acesso aos autos, nos limites da lei.",
+      "A investigação deve respeitar a presunção de inocência."
+    ],
+    passos: [
+      "Verifique se você é investigado, testemunha ou vítima.",
+      "Anote os atos que foram praticados e os prazos informados.",
+      "Busque orientação para acompanhar o inquérito."
+    ],
+    documentos: [
+      "Número do inquérito ou boletim de ocorrência",
+      "Intimações recebidas",
+      "Documentos relacionados ao fato"
+    ],
+    quandoProcurar: "Quando você for citado em um inquérito ou tiver conhecimento de uma investigação contra você.",
+    tags: ["inquérito", "investigação", "polícia", "presunção de inocência"]
+  },
+  {
+    slug: "prisao-em-flagrante-o-que-acontece",
+    categoria: "penal",
+    pergunta: "O que acontece após uma prisão em flagrante?",
+    resumo: "A pessoa é levada à delegacia, que decide sobre a prisão e pode conceder liberdade provisória.",
+    explicacao: [
+      "Na prisão em flagrante, a pessoa é apresentada à autoridade policial logo após o fato. Em até 24 horas, um juiz deve analisar a legalidade da prisão em audiência de custódia.",
+      "O juiz pode manter a prisão, conceder liberdade provisória ou aplicar medidas cautelares diferentes."
+    ],
+    direitos: [
+      "Toda pessoa presa tem direito a permanecer em silêncio.",
+      "Tem direito a comunicar a família e a ser assistida por advogado.",
+      "Tem direito a não ser submetida a tortura ou tratamento degradante."
+    ],
+    passos: [
+      "Solicite contato imediato com advogado ou defensoria pública.",
+      "Informe um familiar sobre o local em que a pessoa se encontra.",
+      "Acompanhe a audiência de custódia e os prazos informados."
+    ],
+    documentos: [
+      "Documento de identidade do preso ou de quem vai acompanhar",
+      "Informações sobre a unidade de custódia ou delegacia"
+    ],
+    quandoProcurar: "Imediatamente, sempre que houver prisão, para acompanhar a audiência de custódia e avaliar a liberdade provisória.",
+    tags: ["flagrante", "prisão", "audiência de custódia", "liberdade provisória"]
+  },
+  {
+    slug: "direito-ao-silencio-e-presuncao-de-inocencia",
+    categoria: "penal",
+    pergunta: "Qual a diferença entre direito ao silêncio e presunção de inocência?",
+    resumo: "O silêncio é uma garantia de quem é investigado. A presunção de inocência diz que ninguém é culpado antes de sentença definitiva.",
+    explicacao: [
+      "O direito ao silêncio protege a pessoa de produzir prova contra si mesma. Ela pode escolher não responder perguntas que possam incriminá-la.",
+      "A presunção de inocência é um princípio constitucional: ninguém é considerado culpado até o trânsito em julgado de sentença penal condenatória."
+    ],
+    direitos: [
+      "Ninguém é obrigado a se autoincriminar.",
+      "A acusação precisa provar a culpa; cabe a ela o ônus da prova."
+    ],
+    passos: [
+      "Antes de falar, converse com seu advogado.",
+      "Responda apenas o que for necessário e com cautela.",
+      "Peça que suas declarações sejam registradas com precisão."
+    ],
+    documentos: [
+      "Documentos relacionados ao caso, para apoiar a defesa"
+    ],
+    quandoProcurar: "Sempre que houver investigação ou processo criminal em andamento.",
+    tags: ["silêncio", "presunção de inocência", "constituição", "defesa"]
+  },
+  {
+    slug: "audiencia-de-custodia-para-que-serve",
+    categoria: "penal",
+    pergunta: "Para que serve a audiência de custódia?",
+    resumo: "É a apresentação da pessoa presa a um juiz em até 24 horas, para verificar a legalidade da prisão.",
+    explicacao: [
+      "Na audiência de custódia, o juiz ouve a pessoa presa, na presença do Ministério Público e da defesa.",
+      "O objetivo é checar se a prisão foi legal e necessária, e se houve maus-tratos ou tortura."
+    ],
+    direitos: [
+      "A pessoa tem direito a ser apresentada ao juiz em até 24 horas.",
+      "Pode pedir liberdade provisória ou medidas cautelares diferentes da prisão."
+    ],
+    passos: [
+      "Confirme com a defesa a data e o horário da audiência.",
+      "Converse com o advogado antes da audiência.",
+      "Informe à defesa eventuais sinais de maus-tratos."
+    ],
+    documentos: [
+      "Documento de identidade",
+      "Informações sobre residência, trabalho e família, se houver"
+    ],
+    quandoProcurar: "Sempre que houver prisão em flagrante ou prisão preventiva, para acompanhar a audiência.",
+    tags: ["audiência de custódia", "prisão", "juiz", "liberdade"]
+  },
+
   // ------------------------------------------------------------ FAMÍLIA
   {
     slug: "pensao-alimenticia-sem-divorcio",

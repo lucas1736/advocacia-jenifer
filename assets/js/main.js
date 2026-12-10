@@ -193,7 +193,7 @@
       '<div class="article__block--cta"><h2>Quer orientação sobre o seu caso?</h2>' +
       "<p>Cada situação é única. Converse com a advogada para uma análise individual.</p>" +
       '<div class="btn-row"><a class="btn btn--gold" data-whatsapp data-msg="' + esc("Olá! Li o artigo \"" + a.pergunta + "\" e gostaria de uma orientação.") + '" target="_blank" rel="noopener">Falar pelo WhatsApp</a>' +
-      '<a class="btn btn--ghost-light" href="contato.html">Enviar mensagem</a></div></div>' +
+      '<a class="btn btn--ghost-light" href="contato.html?categoria=' + encodeURIComponent(a.categoria) + '&tema=' + encodeURIComponent(a.pergunta) + '">Enviar mensagem</a></div></div>' +
       '<p class="disclaimer-small">Conteúdo informativo e geral, que não substitui a análise do seu caso concreto. Não há promessa de resultado.</p>' +
       nav + "</div>";
     preencherDados();
@@ -207,6 +207,11 @@
     if (sel) sel.innerHTML = '<option value="">Selecione (opcional)</option>' + ativas().map(function (a) {
       return '<option value="' + esc(a.nome) + '">' + esc(a.nome) + "</option>";
     }).join("") + '<option value="Outro assunto">Outro assunto</option>';
+    var params = new URLSearchParams(location.search);
+    var areaPre = S.areas.filter(function (a) { return a.id === params.get("categoria") && a.ativo; })[0];
+    if (sel && areaPre) sel.value = areaPre.nome;
+    var tema = $("[name=tema]", form);
+    if (tema && params.get("tema")) tema.value = params.get("tema");
     var status = $("[data-form-status]", form);
     var mostrar = function (ok, texto) {
       status.textContent = texto;
@@ -239,8 +244,9 @@
           .then(function () { btn.disabled = false; });
       } else {
         var corpo = "Nome: " + fd.get("nome") + "\nTelefone: " + fd.get("telefone") + "\nE-mail: " + fd.get("email") +
-          "\nÁrea: " + (fd.get("area") || "-") + "\n\n" + (fd.get("mensagem") || "");
-        location.href = "mailto:" + S.contato.email + "?subject=" + encodeURIComponent("Contato pelo site") +
+          "\nÁrea: " + (fd.get("area") || "-") + "\nAssunto do artigo: " + (fd.get("tema") || "-") + "\n\n" + (fd.get("mensagem") || "");
+        var assunto = "Contato pelo site" + (fd.get("area") ? " - " + fd.get("area") : "") + (fd.get("tema") ? ": " + fd.get("tema") : "");
+        location.href = "mailto:" + S.contato.email + "?subject=" + encodeURIComponent(assunto) +
           "&body=" + encodeURIComponent(corpo);
         mostrar(true, "Se o aplicativo de e-mail não abrir, escreva para " + S.contato.email + ".");
       }
